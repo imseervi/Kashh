@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Friendship Day!</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #ffecd2, #fcb69f);
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      text-align: center;
+      padding: 50px;
+      color: #333;
+    }
+    h1 {
+      font-size: 3em;
+      color: #ff4081;
+    }
+    .message {
+      font-size: 1.5em;
+      margin: 20px auto;
+      max-width: 600px;
+      background: #fff8f0;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .fun {
+      font-size: 1.2em;
+      margin-top: 30px;
+      color: #666;
+    }
+    .emoji {
+      font-size: 2em;
+      margin: 20px 0;
+    }
+    .footer {
+      margin-top: 50px;
+      font-size: 1em;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🌟 Happy Friendship Day! 🌟</h1>
+
+  <div class="emoji">🥳💖🤪😂</div>
+
+  <div class="message">
+    Dear Friend,<br><br>
+    You're the *WiFi to my phone*, the *filter to my selfie*, and the *maggi to my rainy days*!<br><br>
+    Thanks for all the laughs, secrets, silly fights, and crazy plans. You’re the best!<br><br>
+    Let’s never grow up (unless we get paid for it 😜)!
+  </div>
+
+  <div class="fun">
+    👯 BFF Code: <br>
+    "Fight – Patch – Laugh – Repeat!"<br><br>
+    📞 If you ever feel lonely, just remember… <br>
+    I’m just one weird message away! 😂
+  </div>
+
+  <div class="footer">
+    Made with 💕 and unlimited inside jokes.
+  </div>
+
+</body>
+</html>
